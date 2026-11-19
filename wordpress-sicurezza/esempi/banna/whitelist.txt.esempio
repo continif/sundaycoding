@@ -1,0 +1,4 @@
+# /etc/banna/whitelist.txt — un indirizzo o una rete per riga
+# il tuo ufficio, la VPN, il server di monitoraggio. Con Cloudflare davanti: i suoi intervalli.
+203.0.113.10
+198.51.100.0/24

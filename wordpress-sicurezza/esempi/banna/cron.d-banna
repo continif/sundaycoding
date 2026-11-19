@@ -1,0 +1,2 @@
+# /etc/cron.d/banna   (primo giro: lancia a mano con --prova)
+* * * * * root /usr/local/sbin/banna_bruteforce.py 2>>/var/log/banna.log

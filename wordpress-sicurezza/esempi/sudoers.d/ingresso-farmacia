@@ -1,0 +1,3 @@
+# 'ingresso' può diventare QUESTO sito e nessun altro utente (mai root).
+# Si crea con un file temporaneo col punto + visudo -cf + mv, mai a mano.
+ingresso ALL=(w_farmacia) ALL
