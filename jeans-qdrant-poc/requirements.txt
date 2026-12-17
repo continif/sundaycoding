@@ -1,0 +1,4 @@
+qdrant-client>=1.17
+fastembed>=0.7
+snowballstemmer>=2.2
+requests>=2.32
