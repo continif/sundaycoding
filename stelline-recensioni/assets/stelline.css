@@ -1,0 +1,18 @@
+.stelline-riquadro { margin-block: 2rem; padding: 1.25rem; border: 1px solid #ddd; border-radius: 8px; }
+.stelline-voto { color: #b45309; letter-spacing: .1em; margin-inline-end: .5rem; }
+.stelline-form textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; }
+
+/* Le stelline sono radio veri, in ordine 5→1 nell'HTML e girati qui: così
+   "selezionata e tutte quelle dopo" (~) colora quelle a sinistra senza JS. */
+.stelline-scelta { display: flex; flex-direction: row-reverse; justify-content: flex-end; border: 0; padding: 0; margin: 0 0 1rem; position: relative; }
+.stelline-scelta legend { padding: 0; }
+/* Non display:none, o la tastiera non le trova. L'!important serve contro i temi
+   che rimettono i loro pallini (e li schiariscono quando sono disabilitati). */
+.stelline-form .stelline-scelta input[type="radio"] { position: absolute !important; width: 1px; height: 1px; opacity: 0 !important; }
+.stelline-form .stelline-scelta label { font-size: 2rem; line-height: 1.2; margin: 0; padding-inline: .1em; cursor: pointer; color: #999; }
+.stelline-scelta label::before { content: "★"; }
+.stelline-form .stelline-scelta input:checked ~ label,
+.stelline-form .stelline-scelta label:hover,
+.stelline-form .stelline-scelta label:hover ~ label { color: #b45309; }
+.stelline-scelta input:focus-visible + label { outline: 2px solid currentColor; }
+.stelline-riquadro .screen-reader-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
